@@ -1,5 +1,5 @@
 # CaaT(Communication As A Task)
-同期的に働きたいなら、コミュニケーションをタスク化しなさい。
+非同期的に働きたいなら、コミュニケーションをタスク化しなさい。
 
 If you want to work asynchronously, turn communication into tasks.
 
